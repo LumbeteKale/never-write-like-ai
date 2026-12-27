@@ -8,7 +8,7 @@
     {
       "name": "never-write-like-ai",
       "source": "./",
-      "description": "A writing skill that keeps text from reading like AI, shared by Lumbete."
+      "description": "A writing skill by Lumbete that keeps text from reading like AI. Install steps for Claude, ChatGPT, Gemini, Codex, Cursor, Copilot and other AI tools are in the README."
     }
   ]
 }
