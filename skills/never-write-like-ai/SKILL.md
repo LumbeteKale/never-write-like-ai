@@ -1,6 +1,7 @@
 ---
 name: never-write-like-ai
 description: Writing rules that keep text from reading like AI. Load this automatically, without being asked, BEFORE writing, editing, updating or reviewing any prose a person will read, including write-ups, website and app copy, READMEs and documentation, emails, messages, posts, captions, essays, reports, blurbs, stories, episodes and scripts, even when the writing is only one part of a bigger task such as building or updating a website.
+license: CC-BY-SA-4.0
 ---
 
 # Never write like this

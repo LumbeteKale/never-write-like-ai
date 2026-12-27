@@ -1,12 +1,12 @@
 # never-write-like-ai
 
-I'm Lumbete ([@LumbeteKale](https://github.com/LumbeteKale)), and this is a writing skill I use and share. It gives Claude a checklist of habits that make text read like AI, and asks it to avoid them when it writes and to fix them when it edits.
+I'm Lumbete ([@LumbeteKale](https://github.com/LumbeteKale)), and this is a writing skill I use and share. It gives an AI assistant a checklist of habits that make text read like AI, and asks it to avoid them when it writes and to fix them when it edits.
 
 I write serialized fiction and build websites, so I wanted one set of rules that covers both.
 
 ## What it does
 
-- Loads by itself when a task involves writing: website copy, READMEs, emails, posts, reports, stories, scripts.
+- Loads by itself, in tools that support skills, when a task involves writing: website copy, READMEs, emails, posts, reports, stories, scripts.
 - Keeps new drafts clear of the habits on the list.
 - When you ask it to check a text, rewrites only the lines that need it, keeps your meaning and facts, and lists what changed.
 - Has a section for fiction: stated feelings, over-polished dialogue, stock body reactions, episodes that all end the same way.
@@ -18,7 +18,9 @@ It can't guarantee that a reader or a detector will take your text as human. Rem
 
 ## Install
 
-### Claude Code, as a plugin
+The skill is a standard `SKILL.md` folder. Pick your tool.
+
+### Claude Code
 
 Run these two commands inside Claude Code:
 
@@ -27,24 +29,45 @@ Run these two commands inside Claude Code:
 /plugin install never-write-like-ai@lumbete-skills
 ```
 
-### Claude Code, by hand
+### Codex, Cursor, Gemini CLI, GitHub Copilot and others
 
-Copy the folder `skills/never-write-like-ai` into your personal skills folder, then start a new session.
+With a recent [GitHub CLI](https://cli.github.com/) (`gh skill` is still in preview), run the line for your tool:
 
-- Windows: `%USERPROFILE%\.claude\skills\`
-- macOS and Linux: `~/.claude/skills/`
+```
+gh skill install LumbeteKale/never-write-like-ai never-write-like-ai --agent codex --scope user
+gh skill install LumbeteKale/never-write-like-ai never-write-like-ai --agent cursor --scope user
+gh skill install LumbeteKale/never-write-like-ai never-write-like-ai --agent gemini-cli --scope user
+gh skill install LumbeteKale/never-write-like-ai never-write-like-ai --agent github-copilot --scope user
+```
 
-### Other tools
+`gh skill install --help` lists the other supported agents.
 
-The skill is one Markdown file, [SKILL.md](skills/never-write-like-ai/SKILL.md). You can paste it into any assistant's custom instructions.
+### By hand
+
+Copy the folder `skills/never-write-like-ai` to your tool's skills folder, then start a new session.
+
+| Tool | Personal skills folder |
+| --- | --- |
+| Claude Code | `~/.claude/skills/` |
+| Codex, Cursor, Gemini CLI | `~/.agents/skills/` |
+| GitHub Copilot | `~/.copilot/skills/` |
+
+On Windows, `~` is `%USERPROFILE%`.
+
+### ChatGPT, Gemini, and anything without skills
+
+These can't load the skill by themselves, so give them the rules directly:
+
+- **Short version:** paste [prompts/short.txt](prompts/short.txt) into custom instructions or saved preferences. It fits in 1,500 characters.
+- **Full version:** add [SKILL.md](skills/never-write-like-ai/SKILL.md) to a project's or custom assistant's files, or attach it to a chat, and say "Follow this when you write for me."
 
 ## Use
 
-It should switch on by itself. To run it on something you already have:
+In tools with skills it should switch on by itself. To run it on something you already have:
 
 > Run this against the never-write-like-AI skill.
 
-To make automatic use more dependable, add this to your `CLAUDE.md`:
+To make automatic use more dependable, add this to the instructions file your tool reads (`CLAUDE.md`, `AGENTS.md`, `GEMINI.md` and so on):
 
 ```markdown
 Whenever a task involves writing or changing text a person will read, load the
