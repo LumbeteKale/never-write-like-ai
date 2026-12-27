@@ -1,0 +1,14 @@
+{
+  "name": "lumbete-skills",
+  "description": "Skills shared by Lumbete.",
+  "owner": {
+    "name": "Lumbete"
+  },
+  "plugins": [
+    {
+      "name": "never-write-like-ai",
+      "source": "./",
+      "description": "A writing skill that keeps text from reading like AI, shared by Lumbete."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "never-write-like-ai",
+  "version": "1.0.0",
+  "description": "A writing skill that keeps text from reading like AI, shared by Lumbete.",
+  "author": {
+    "name": "Lumbete",
+    "url": "https://github.com/LumbeteKale"
+  },
+  "homepage": "https://github.com/LumbeteKale/never-write-like-ai",
+  "repository": "https://github.com/LumbeteKale/never-write-like-ai",
+  "license": "CC-BY-SA-4.0",
+  "keywords": ["writing", "editing", "style", "claude-skill"]
+}
